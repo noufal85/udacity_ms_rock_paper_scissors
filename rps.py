@@ -19,6 +19,14 @@ class Player:
         """Remember the round when a strategy needs to do so."""
 
 
+class RockPlayer(Player):
+    """Player that always chooses rock."""
+
+    def move(self):
+        """Return rock."""
+        return "rock"
+
+
 class RandomPlayer(Player):
     """Player that chooses a move randomly."""
 
