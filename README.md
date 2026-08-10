@@ -8,7 +8,7 @@ programming.
 - Multiple rounds with a running score and final winner announcement.
 - Human input validation with retry prompts for invalid moves.
 - Four computer strategies:
-  - `Player`: always plays rock.
+  - `RockPlayer`: always plays rock.
   - `RandomPlayer`: chooses a random move.
   - `ReflectPlayer`: repeats the opponent's previous move.
   - `CyclePlayer`: cycles through rock, paper, and scissors.

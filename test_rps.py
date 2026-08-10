@@ -30,6 +30,12 @@ class RockPaperScissorsTests(unittest.TestCase):
 
         self.assertEqual(player.move(), "rock")
 
+    def test_rock_player_is_a_player_that_plays_rock(self):
+        player = rps.RockPlayer()
+
+        self.assertIsInstance(player, rps.Player)
+        self.assertEqual(player.move(), "rock")
+
     def test_random_player_returns_a_valid_move(self):
         player = rps.RandomPlayer()
 
